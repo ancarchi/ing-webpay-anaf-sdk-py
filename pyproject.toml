@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ing-anaf-sdk"
+version = "0.1.0"
+description = "Experimental direct ING WebPay and ANAF e-Factura Python SDK"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Project contributors"}]
+classifiers = ["Programming Language :: Python :: 3"]
+dependencies = ["httpx>=0.28.1,<0.29", "cryptography>=44"]
+
+[project.optional-dependencies]
+postgres-test = ["psycopg[binary]>=3.2,<4"]
+quality-test = ["hypothesis>=6,<7", "coverage>=7.6,<8"]
+fuzz-test = ["atheris>=3.0,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/ancarchi/ing-webpay-anaf-sdk-py"
+Repository = "https://github.com/ancarchi/ing-webpay-anaf-sdk-py"
+Issues = "https://github.com/ancarchi/ing-webpay-anaf-sdk-py/issues"

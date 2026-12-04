@@ -1,0 +1,10 @@
+include LICENSE NOTICE README.md pyproject.toml MANIFEST.in
+recursive-include src/ing_anaf_sdk *.py
+prune tests
+prune quality-tests
+prune integration-tests
+prune scripts
+prune docs
+prune .github
+prune artifacts
+global-exclude *.pyc __pycache__ .env .env.* *.pem *.p12 *.pfx *.key
